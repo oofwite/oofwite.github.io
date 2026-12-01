@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: LLM agents · Multi-agent systems · Graph learning
+subtitle: LLM agents · Multi-agent systems · Structured data
 
 profile:
   align: right
@@ -33,10 +33,11 @@ I am currently a Research Assistant at the Data Intelligence and Reasoning Lab a
 
 ## Research Interests
 
-- **Long-horizon LLM agents:** Agents that plan, search, and use tools over many steps, and how reinforcement learning can teach them when to keep going, change course, or stop.
-- **Efficient and trustworthy search agents:** Knowing how much to search and when the gathered evidence is enough to answer, and evaluating cost and reliability alongside accuracy.
-- **Multi-agent systems:** How specialized agents divide work and coordinate, and when coordination actually helps, building on [GraphMAS](https://arxiv.org/abs/2609.39777).
-- **Graphs and structure for agents:** Using graph structure as context, memory, or a tool that helps agents organize and reason over what they retrieve, extending my work on [OMG-VLM](https://arxiv.org/abs/2607.19128).
+I work on making **LLM agents both efficient and generalizable across open-ended tasks**. Static agent pipelines struggle because a single fixed strategy wastes compute on straightforward queries while falling short on harder problems. My work frames this challenge as dynamic resource allocation, studying how agents can learn to budget context, expertise, and effort per task and transfer that judgment to unseen domains.
+
+- **Context (what evidence to read).** Selecting and structuring relevant evidence instead of feeding all raw inputs into the prompt. Building on [OMG-VLM](https://arxiv.org/abs/2607.19128), I study how multimodal and relational graph structure can serve as compact context, memory, or a retrieval tool so agents organize retrieved information and filter out noise.
+- **Expertise (whose reasoning to apply).** Matching subproblems to specialist agents and knowing when collaboration genuinely pays off. Building on [GraphMAS](https://arxiv.org/abs/2609.39777), I study how graph-structured multi-agent systems assign roles, route subtasks, and coordinate reasoning while avoiding extra overhead on cases a single model can handle.
+- **Effort (how much reasoning and tool use to spend).** Budgeting reasoning steps and tool calls in long-horizon, multi-turn tasks such as deep search. Using reinforcement learning from sparse, delayed feedback, I study how agents judge when gathered evidence is enough to answer, when to search further or change strategy, and how to evaluate allocation cost and reliability alongside final accuracy.
 
 ## Awards & Honors
 
